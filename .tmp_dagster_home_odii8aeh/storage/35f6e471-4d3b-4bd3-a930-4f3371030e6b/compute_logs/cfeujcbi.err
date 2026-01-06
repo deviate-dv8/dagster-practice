@@ -1,0 +1,7 @@
+[32m2026-01-06 10:25:48 +0800[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 35f6e471-4d3b-4bd3-a930-4f3371030e6b - 321550 - LOGS_CAPTURED - Started capturing logs in process (pid: 321550).
+[32m2026-01-06 10:25:48 +0800[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 35f6e471-4d3b-4bd3-a930-4f3371030e6b - 321550 - processed_data - STEP_START - Started execution of step "processed_data".
+[32m2026-01-06 10:25:48 +0800[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 35f6e471-4d3b-4bd3-a930-4f3371030e6b - 321550 - processed_data - STEP_OUTPUT - Yielded output "result" of type "Any". (Type check passed).
+[32m2026-01-06 10:25:48 +0800[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 35f6e471-4d3b-4bd3-a930-4f3371030e6b - processed_data - Writing file at: /home/dan/Desktop/Projects/dagster-practice/.tmp_dagster_home_odii8aeh/storage/processed_data using PickledObjectFilesystemIOManager...
+[32m2026-01-06 10:25:48 +0800[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 35f6e471-4d3b-4bd3-a930-4f3371030e6b - 321550 - processed_data - ASSET_MATERIALIZATION - Materialized value processed_data.
+[32m2026-01-06 10:25:48 +0800[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 35f6e471-4d3b-4bd3-a930-4f3371030e6b - 321550 - processed_data - HANDLED_OUTPUT - Handled output "result" using IO manager "io_manager"
+[32m2026-01-06 10:25:48 +0800[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 35f6e471-4d3b-4bd3-a930-4f3371030e6b - 321550 - processed_data - STEP_SUCCESS - Finished execution of step "processed_data" in 83ms.
